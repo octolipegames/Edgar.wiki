@@ -2,7 +2,7 @@ Welcome to the Edgar wiki!
 
 This is a work in progress. Sections to complete:
 
-##Player's manual
+#Player's manual
 
 ###Movements
 
@@ -24,16 +24,16 @@ While jumping, you can program your next move. Exemple: a tap mid-air makes Edga
 
 The first level is a tutorial, the second one is very straightforward. Then it gets more complicated. Please tell us if the difficulty curve doesn't seem good.
 
-##Help Wanted
+#Help Wanted
 
 Any help is welcome. Feel free to point out issues or do pull requests.
 
 Do you know good iOS FOSS (free and open source) games? We'd like to know more of them.
 
-##How to compile
+#How to compile
 
 You need [Xcode](https://developer.apple.com/xcode/) to compile the sources. The game can then run in a simulator or in your iPhone/iPad/iPod if you plug it to your computer USB port.
 
-##Android port with Godot
+#Android port with Godot
 
 This is our next goal! Porting Edgar the Explorer to Android using [Godot Engine](http://www.godotengine.org).
