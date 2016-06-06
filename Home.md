@@ -6,13 +6,13 @@ This is a work in progress. Sections to complete:
 
 ###Movements
 
-Swipe left / right to run left or right
+* Swipe left / right to run left or right
 
-Swipe up to jump
+* Swipe up to jump
 
-Diagonal swipe to jump left / right
+* Diagonal swipe to jump left / right
 
-Tap to stop
+* Tap to stop
 
 While jumping, you can program your next move. Exemple: a tap mid-air makes Edgar stop when he lands. Swiping right will make him change direction when he lands.
 
@@ -22,7 +22,7 @@ While jumping, you can program your next move. Exemple: a tap mid-air makes Edga
 
 ###Levels
 
-The first level is a tutorial. The second one is very straightforward. I gets slowly more complicated. Please tell us if the difficulty curve doesn't seem good.
+The first level is a tutorial, the second one is very straightforward. Then it gets more complicated. Please tell us if the difficulty curve doesn't seem good.
 
 ##Help Wanted
 
