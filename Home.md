@@ -1,7 +1,5 @@
 Welcome to the Edgar wiki!
 
-This is a work in progress. Sections to complete:
-
 #Player's manual
 
 ###Movements
@@ -18,11 +16,11 @@ While jumping, you can program your next move. Exemple: a tap mid-air makes Edga
 
 ###Goal
 
-“Thank you for enrolling at GreenAlien. Your first task is to inspect an underground laboratory which does illegal in vivo alien testing”, says the introduction text. Basically, you have to find your way to the next laboratory room until you reach the 7th and last level.
+“Thank you for enrolling at GreenAlien. Your first task is to inspect an underground laboratory which does illegal in vivo alien testing”, says the introduction text. But actually, your own goal is to escape from this crazy place.
 
 ###Levels
 
-The first level is a tutorial, the second one is very straightforward. Then it gets more complicated. Please tell us if the difficulty curve doesn't seem good.
+The first level is a tutorial, the second one is very straightforward. Then it gets tougher. Please tell us if the difficulty curve doesn't seem good.
 
 #Help Wanted
 
